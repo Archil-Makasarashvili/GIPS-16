@@ -1,7 +1,7 @@
 #pragma once
 
 
-// U6 assignments from MCU.kicad_sch; routed PCB remains unverified.
+// U6 assignments from MCU.kicad_sch. Routed PCB remains unverified.
 #define GIPS_PIN_ANODE_1 4
 #define GIPS_PIN_ANODE_2 0
 #define GIPS_PIN_ANODE_3 1
