@@ -7,6 +7,11 @@ and unrelated behavior unless changing them is necessary. Do not refactor or edi
 unrelated files.
 Write code for human maintainers. Use the simplest clear implementation; avoid
 clever abstractions, generic frameworks, and flexibility with no current need.
+Keep control flow direct. Do not add checks, state, logging, or temporary
+variables unless they protect a real contract, prevent invalid behavior, or
+change what the program does. Check failures only when there is a useful action
+to take. Choose concise, accurate names based on what values represent, not how
+they happen to be stored.
 Do not use em dashes or semicolons in code comments or user-visible strings,
 including logs and CLI text. Semicolons required by C syntax are unaffected.
 Before reporting done, inspect the final diff and file status. Confirm that each
