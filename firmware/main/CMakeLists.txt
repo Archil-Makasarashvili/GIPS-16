@@ -1,2 +1,2 @@
 idf_component_register(SRCS "main.c"
-                       REQUIRES display rtc console log)
+                       PRIV_REQUIRES cli display freertos esp_timer log lvgl)

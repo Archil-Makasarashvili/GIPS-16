@@ -215,7 +215,7 @@ esp_err_t gips_rtc_write(const struct tm *time)
   {
     return ESP_ERR_INVALID_STATE;
   }
-  // DS3231M weekday is 1-7; calculate it from the validated date.
+  // DS3231M weekday is 1-7. Calculate it from the validated date.
   uint8_t data[] = {0, to_bcd(time->tm_sec), to_bcd(time->tm_min),
                     to_bcd(time->tm_hour), weekday(time) + 1,
                     to_bcd(time->tm_mday), to_bcd(time->tm_mon + 1),
@@ -246,7 +246,7 @@ esp_err_t gips_rtc_write(const struct tm *time)
   {
     return err;
   }
-  // Alarm flags clear on writing zero; writing one preserves flags that
+  // Alarm flags clear on writing zero. Writing one preserves flags that
   // become set between the read and write.
   uint8_t clear_osf[] = {k_status_register, (status & (uint8_t)~k_osf) | 0x03};
   return i2c_master_transmit(_device, clear_osf, sizeof(clear_osf),
