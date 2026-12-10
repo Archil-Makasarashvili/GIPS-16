@@ -1,19 +1,17 @@
 #pragma once
 
 
-#include <stdint.h>
+#include <stdbool.h>
 
 #include "esp_err.h"
 
 
-enum
-{
-  GIPS_BUTTON_MENU = 1u << 0,
-  GIPS_BUTTON_MODE = 1u << 1,
-  GIPS_BUTTON_SET = 1u << 2,
-};
-
-
 esp_err_t gips_buttons_init(void);
-// Returns a mask of pressed buttons once implemented.
-esp_err_t gips_buttons_read(uint8_t *pressed);
+
+// Call init first, then poll periodically to advance all 20 ms debounce states.
+esp_err_t gips_buttons_poll(void);
+
+// Getters return the latest debounced state and false before init.
+bool gips_button_menu_is_pressed(void);
+bool gips_button_mode_is_pressed(void);
+bool gips_button_set_is_pressed(void);
