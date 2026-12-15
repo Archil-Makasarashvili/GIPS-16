@@ -1,4 +1,6 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "GIPS-16-1") (type "KiCad") (uri "${KIPRJMOD}/GIPS-16-1.pretty") (options "") (descr ""))
+	(lib (name "GIPS-16-1") (type "KiCad") (uri "${KIPRJMOD}/GIPS-16-1.pretty") (options "") (descr ""))
+	(lib (name "USB_Type-C_vertical_TH") (type "KiCad") (uri "${KIPRJMOD}/GIPS-16-1.pretty/USB_Type-C_vertical_TH.pretty") (options "") (descr ""))
 )

@@ -1177,8 +1177,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TR"
-				(at 0 6.35 0)
+			(property "Reference" "TR1"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1187,8 +1187,8 @@
 					)
 				)
 			)
-			(property "Value" "TRANSF1"
-				(at 0 -6.35 0)
+			(property "Value" "CEEH54"
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1197,7 +1197,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Transformer_SMD:Pulse_P0926NL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1389,7 +1389,7 @@
 			)
 			(symbol "TRANSF1_1_1"
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at 5.08 -5.08 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1407,25 +1407,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
+					(at -5.08 5.08 0)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1453,6 +1435,24 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1906,6 +1906,12 @@
 		(uuid "1e90d6ed-b5ba-4ba9-be5f-3a3b0dec2a5a")
 	)
 	(junction
+		(at 53.34 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1febd8d0-adb3-49c4-bf4d-ab5a0f976c53")
+	)
+	(junction
 		(at 109.22 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1969,13 +1975,7 @@
 		(at 105.41 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bceda4e1-ba69-458a-981b-c49c0ec9dcd2")
-	)
-	(junction
-		(at 53.34 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c99ad37c-b4e4-4540-849e-e5b496dfeae7")
+		(uuid "99e2d79d-8122-4381-b527-94854d41c525")
 	)
 	(junction
 		(at 124.46 82.55)
@@ -2024,6 +2024,16 @@
 			(type default)
 		)
 		(uuid "0cfa6f0f-be2b-42c1-807d-704ef4b1f8e9")
+	)
+	(wire
+		(pts
+			(xy 105.41 33.02) (xy 118.11 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "102bf754-ed66-4b65-ad0d-78f270c0d50b")
 	)
 	(wire
 		(pts
@@ -2097,16 +2107,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 33.02) (xy 105.41 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33ace877-7777-4177-b44d-1d29023b080d")
-	)
-	(wire
-		(pts
 			(xy 127 119.38) (xy 127 123.19)
 		)
 		(stroke
@@ -2144,6 +2144,16 @@
 			(type default)
 		)
 		(uuid "3ef24459-b249-4cdb-b875-a2c97ec5f057")
+	)
+	(wire
+		(pts
+			(xy 53.34 33.02) (xy 68.58 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4107e5b8-5121-4f32-b9d0-7d5d2dd6c1ad")
 	)
 	(wire
 		(pts
@@ -2237,16 +2247,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 33.02) (xy 68.58 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7daa6fc8-3280-46d0-a591-04a3f14e6863")
-	)
-	(wire
-		(pts
 			(xy 120.65 63.5) (xy 124.46 63.5)
 		)
 		(stroke
@@ -2307,7 +2307,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 33.02) (xy 118.11 33.02)
+			(xy 88.9 33.02) (xy 105.41 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3433,6 +3433,87 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 105.41 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21271248-e950-48df-9d50-f3b14339729d")
+		(property "Reference" "C4"
+			(at 106.172 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF x 25V"
+			(at 107.696 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
+			(at 106.3752 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 105.41 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f8763f13-8731-4dc7-8f43-0e055bf03a3d")
+		)
+		(pin "1"
+			(uuid "15d7e580-e5ad-408c-8c2d-7b91ec545784")
+		)
+		(instances
+			(project "GIPS-16-1"
+				(path "/b7fa559f-077f-43a6-9232-79c3a6132fcf/79e7df25-13e2-461a-becb-4ddb7f2dcd5e"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 185.42 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -3827,87 +3908,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 105.41 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "36e9db4b-4c21-45f4-b353-d8c10848f07d")
-		(property "Reference" "C4"
-			(at 106.172 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1000uF x 16v"
-			(at 107.442 39.116 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
-			(at 106.3752 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 105.41 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f0a28fdb-0b42-48b8-8606-6bdc3a6ebdc9")
-		)
-		(pin "1"
-			(uuid "1dfa10ba-7e43-49a5-aaa4-f033dc2c7f83")
-		)
-		(instances
-			(project "GIPS-16-1"
-				(path "/b7fa559f-077f-43a6-9232-79c3a6132fcf/79e7df25-13e2-461a-becb-4ddb7f2dcd5e"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:US1M")
 		(at 116.84 101.6 180)
 		(unit 1)
@@ -4168,87 +4168,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 53.34 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "517ef3c4-96f5-4f09-8641-c81c32f433d5")
-		(property "Reference" "C5"
-			(at 47.244 34.544 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1000uF x 16v"
-			(at 38.608 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
-			(at 54.3052 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 53.34 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "19073743-5317-4093-86ad-fa361d18f930")
-		)
-		(pin "1"
-			(uuid "58537d27-0cc3-4cf8-be79-7820af94ddef")
-		)
-		(instances
-			(project "GIPS-16-1"
-				(path "/b7fa559f-077f-43a6-9232-79c3a6132fcf/79e7df25-13e2-461a-becb-4ddb7f2dcd5e"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 124.46 105.41 0)
 		(unit 1)
@@ -4481,7 +4400,7 @@
 		(pin "3"
 			(uuid "1c7c0006-eee0-4483-aaf3-8c8c3ff764b0")
 		)
-		(pin "2"
+		(pin "6"
 			(uuid "3dc15f24-4abb-46af-a63d-6998cdb6b19d")
 		)
 		(pin "1"
@@ -5960,6 +5879,87 @@
 			(project "GIPS-16-1"
 				(path "/b7fa559f-077f-43a6-9232-79c3a6132fcf/79e7df25-13e2-461a-becb-4ddb7f2dcd5e"
 					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 53.34 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a8ab134-77a0-420b-a632-6e224559e685")
+		(property "Reference" "C5"
+			(at 49.276 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF x 25V"
+			(at 41.148 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
+			(at 54.3052 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 53.34 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7139bd7c-b19b-49d9-977b-955fd96989d8")
+		)
+		(pin "1"
+			(uuid "6e633131-84ea-476c-bd5a-f5e70c46afa9")
+		)
+		(instances
+			(project "GIPS-16-1"
+				(path "/b7fa559f-077f-43a6-9232-79c3a6132fcf/79e7df25-13e2-461a-becb-4ddb7f2dcd5e"
+					(reference "C5")
 					(unit 1)
 				)
 			)
