@@ -82,7 +82,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../Mechanical/GIPS-16_3D/GIPS-16.step"
+	(model "${KIPRJMOD}/../Mechanical/GIPS-16.step"
 		(opacity 0.5200)
 		(offset
 			(xyz 31.5 -14 -38)
