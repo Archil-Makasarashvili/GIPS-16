@@ -5838,7 +5838,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GIPS-16-1:USB_Type-C_Vertical_TH"
+		(property "Footprint" "GIPS-16-1:USB-C-TH_HX-TYPE-C-16P-180-LC-BH10.0-TYPE-C-VERTICAL"
 			(at 43.18 102.87 0)
 			(hide yes)
 			(show_name no)
