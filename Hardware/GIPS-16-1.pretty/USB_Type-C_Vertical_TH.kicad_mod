@@ -196,4 +196,9 @@
 		(uuid "bee83ed2-90a6-4abf-ad15-a9ed61bbe25d")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/GIPS-16-1.3dshapes/HX-TYPE-C-16P-180-LC-B-H10.step"
+		(offset (xyz 2.6 5.5 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

@@ -1458,7 +1458,7 @@
 			(uuid "0833d977-e647-4211-b1ae-8ed4917187ca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_G-Switch_GT-USB-7010ASV.step"
+		(model "${KIPRJMOD}/GIPS-16-1.3dshapes/GT-USB-7010ASV.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3211,7 +3211,7 @@
 			)
 		)
 	)
-	(footprint "USB_Type-C_vertical_TH:USB_Type-C_Vertical_TH"
+	(footprint "GIPS-16-1:USB_Type-C_Vertical_TH"
 		(layer "F.Cu")
 		(uuid "5ad2e2d5-35c5-4120-a196-2d40e6c9385c")
 		(at 123.24 51.733 180)
@@ -3473,6 +3473,17 @@
 			(uuid "c8984b37-204f-4dad-bc26-e563acf476b2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/GIPS-16-1.3dshapes/HX-TYPE-C-16P-180-LC-B-H10.step"
+			(offset
+				(xyz 2.6 5.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "GIPS-16-1:GIPS-16-1_3D"
 		(layer "F.Cu")
@@ -3565,7 +3576,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Acho/Mega/My Clocks/GIPS-16-1/GIPS-16-1/GIPS-16-1/Mechanical/GIPS-16.step"
+		(model "${KIPRJMOD}/../Mechanical/GIPS-16.step"
 			(opacity 0.5200)
 			(offset
 				(xyz 1 6 -42)
@@ -7761,15 +7772,15 @@
 			(uuid "7664b585-6851-4e94-b565-be3424adee3b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Battery.3dshapes/BatteryHolder_Keystone_3002_1x2032.step"
+		(model "${KIPRJMOD}/GIPS-16-1.3dshapes/Keystone_3002.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -0.1 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -8092,11 +8103,11 @@
 	(footprint "GIPS-16-1:GIPS-16-1_CON"
 		(layer "F.Cu")
 		(uuid "b51e2e64-73cd-47a7-8b85-92ee4c8ea0a8")
-		(at 155.416 91.44 90)
+		(at 207.11 91.1865 -90)
 		(descr "GIPS-16-1 Conbector, 3mm pitch, NC pins based on GIPS-16 DS")
 		(tags "GIPS-16-1")
 		(property "Reference" "J2"
-			(at 0.5 -1.73 90)
+			(at 0.5 -1.73 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ff34f43c-0bdf-47d2-b130-9f9240524e44")
@@ -8108,7 +8119,7 @@
 			)
 		)
 		(property "Value" "GIPS-16 Pins"
-			(at 3 52.5 180)
+			(at 3 52.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "d8465ee7-643f-40e2-813c-a2d8b99225fd")
@@ -8120,7 +8131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8133,7 +8144,7 @@
 			)
 		)
 		(property "Description" "GIPS-16-1 Conbector, 3mm pitch, NC pins based on GIPS-16 DS"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8148,33 +8159,17 @@
 		(path "/81fa3c6c-a6e6-4c67-86e1-cec8d34a84ce")
 		(sheetname "/")
 		(sheetfile "GIPS-16-1.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "16" "17" "18" "19" "21")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 1.5 -1.5)
+			(start -1.5 64.5)
 			(end 1.5 64.5)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "da2299b6-9e2f-4f00-91c1-d9407f6a7915")
-		)
-		(fp_line
-			(start -1.5 -1.5)
-			(end 1.5 -1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a639e946-0fe9-4d8c-9a16-c62b7914c604")
+			(uuid "e16fa101-812b-46e1-af73-6474306d89d5")
 		)
 		(fp_line
 			(start -1.5 -1.5)
@@ -8187,14 +8182,24 @@
 			(uuid "223ba900-efa1-4a90-a941-c4a857871454")
 		)
 		(fp_line
-			(start -1.5 64.5)
+			(start -1.5 -1.5)
+			(end 1.5 -1.5)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a639e946-0fe9-4d8c-9a16-c62b7914c604")
+		)
+		(fp_line
+			(start 1.5 -1.5)
 			(end 1.5 64.5)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e16fa101-812b-46e1-af73-6474306d89d5")
+			(uuid "da2299b6-9e2f-4f00-91c1-d9407f6a7915")
 		)
 		(fp_rect
 			(start -0.75 62.75)
@@ -8208,81 +8213,15 @@
 			(uuid "0ee0ab5b-29fe-455c-8b35-c3c5491a968e")
 		)
 		(fp_circle
-			(center 0 21)
-			(end 0.5 21)
+			(center 0 57)
+			(end 0.5 57)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.SilkS")
-			(uuid "d73f0dc7-4ce0-4368-8709-d628705d2039")
-		)
-		(fp_circle
-			(center 0 24)
-			(end 0.5 24)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "89d4407e-1ecf-44cc-becf-2cba8b3b840c")
-		)
-		(fp_circle
-			(center 0 27)
-			(end 0.5 27)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "43431285-d8b1-4a8b-bd91-0d6984acf0a8")
-		)
-		(fp_circle
-			(center 0 30)
-			(end 0.5 30)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "ed298b8c-d074-4d38-9d5c-e41941341417")
-		)
-		(fp_circle
-			(center 0 33)
-			(end 0.5 33)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "abd41098-e870-4d5a-9202-c4c262f6dcdd")
-		)
-		(fp_circle
-			(center 0 36)
-			(end 0.5 36)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "5aca3270-c541-4e93-a45b-efaffa802c64")
-		)
-		(fp_circle
-			(center 0 39)
-			(end 0.5 39)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "d089ab8f-3844-4030-9e33-d17da3128fa2")
+			(uuid "0e0915d7-cf26-4d9e-8c0f-60289f006af2")
 		)
 		(fp_circle
 			(center 0 42)
@@ -8296,15 +8235,81 @@
 			(uuid "0cd4b335-fd16-4724-9eb3-a9babce2bb4b")
 		)
 		(fp_circle
-			(center 0 57)
-			(end 0.5 57)
+			(center 0 39)
+			(end 0.5 39)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.SilkS")
-			(uuid "0e0915d7-cf26-4d9e-8c0f-60289f006af2")
+			(uuid "d089ab8f-3844-4030-9e33-d17da3128fa2")
+		)
+		(fp_circle
+			(center 0 36)
+			(end 0.5 36)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "5aca3270-c541-4e93-a45b-efaffa802c64")
+		)
+		(fp_circle
+			(center 0 33)
+			(end 0.5 33)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "abd41098-e870-4d5a-9202-c4c262f6dcdd")
+		)
+		(fp_circle
+			(center 0 30)
+			(end 0.5 30)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "ed298b8c-d074-4d38-9d5c-e41941341417")
+		)
+		(fp_circle
+			(center 0 27)
+			(end 0.5 27)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "43431285-d8b1-4a8b-bd91-0d6984acf0a8")
+		)
+		(fp_circle
+			(center 0 24)
+			(end 0.5 24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "89d4407e-1ecf-44cc-becf-2cba8b3b840c")
+		)
+		(fp_circle
+			(center 0 21)
+			(end 0.5 21)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "d73f0dc7-4ce0-4368-8709-d628705d2039")
 		)
 		(fp_rect
 			(start -2 -2)
@@ -8317,47 +8322,8 @@
 			(layer "F.CrtYd")
 			(uuid "c6df93d6-8237-4a31-b181-14371da070fd")
 		)
-		(fp_text user "1"
-			(at 2 0.5 90)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "1efe99c5-f269-4010-93ef-cede5540ac4c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(fp_text user "7"
-			(at 1.5 18.5 90)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "235738f1-f277-435a-ac77-d24c297a2ef2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(fp_text user "16"
-			(at 1.5 45.5 90)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "769ee3f1-8311-4e92-abf4-5b53936a105b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-				(justify left bottom)
-			)
-		)
 		(fp_text user "21"
-			(at 1.5 60.5 90)
+			(at 1.5 60.5 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "c65c86e6-ff30-4f72-9296-4599ddd49d2c")
@@ -8369,8 +8335,47 @@
 				(justify left bottom)
 			)
 		)
+		(fp_text user "16"
+			(at 1.5 45.5 270)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "769ee3f1-8311-4e92-abf4-5b53936a105b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "7"
+			(at 1.5 18.5 270)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "235738f1-f277-435a-ac77-d24c297a2ef2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "1"
+			(at 2 0.5 270)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "1efe99c5-f269-4010-93ef-cede5540ac4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+				(justify left bottom)
+			)
+		)
 		(fp_text user "${REFERENCE}"
-			(at 3 31.5 180)
+			(at 3 31.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "df34a756-7e94-4f74-9261-e8f9c4faa2dd")
@@ -8381,8 +8386,40 @@
 				)
 			)
 		)
+		(pad "" np_thru_hole circle
+			(at 1.5 -6 270)
+			(size 1.27 1.27)
+			(drill 3.4)
+			(layers "*.Cu" "*.Mask")
+			(thermal_bridge_angle 90)
+			(uuid "ad0d814a-83f7-4434-8b27-1a7b0cbc62a7")
+		)
+		(pad "" np_thru_hole circle
+			(at 1.5 69 270)
+			(size 1.27 1.27)
+			(drill 3.4)
+			(layers "*.Cu" "*.Mask")
+			(thermal_bridge_angle 90)
+			(uuid "1c85a722-9a75-49d1-a645-bce7f305451e")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.5 -6 270)
+			(size 1.27 1.27)
+			(drill 3.4)
+			(layers "*.Cu" "*.Mask")
+			(thermal_bridge_angle 90)
+			(uuid "69d0be20-51d3-4bbc-b589-f7c036100895")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.5 69 270)
+			(size 1.27 1.27)
+			(drill 3.4)
+			(layers "*.Cu" "*.Mask")
+			(thermal_bridge_angle 90)
+			(uuid "0a67987d-4a32-462a-a683-8f67a40bfcc0")
+		)
 		(pad "1" thru_hole rect
-			(at 0 0 90)
+			(at 0 0 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8393,7 +8430,7 @@
 			(uuid "6d4c622b-0211-4c6f-9b76-f2fce27c301b")
 		)
 		(pad "2" thru_hole circle
-			(at 0 3 90)
+			(at 0 3 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8406,7 +8443,7 @@
 			(uuid "c4728eaf-5e41-4cad-b16e-d08deb602150")
 		)
 		(pad "3" thru_hole circle
-			(at 0 6 90)
+			(at 0 6 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8419,7 +8456,7 @@
 			(uuid "17e6a01a-7a67-4256-9167-5bd7874102f1")
 		)
 		(pad "4" thru_hole circle
-			(at 0 9 90)
+			(at 0 9 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8432,7 +8469,7 @@
 			(uuid "5802b9ca-2889-4e21-84df-d30419a2ab64")
 		)
 		(pad "5" thru_hole circle
-			(at 0 12 90)
+			(at 0 12 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8445,7 +8482,7 @@
 			(uuid "2761ac74-b424-4edc-a93f-c88fd6f158d2")
 		)
 		(pad "6" thru_hole circle
-			(at 0 15 90)
+			(at 0 15 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8458,7 +8495,7 @@
 			(uuid "4a0061f5-2172-4b97-bf7c-e3170bc120d0")
 		)
 		(pad "7" thru_hole circle
-			(at 0 18 90)
+			(at 0 18 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8471,7 +8508,7 @@
 			(uuid "ecfd953d-aede-4ffd-8a2b-81ceeb93e7d6")
 		)
 		(pad "16" thru_hole circle
-			(at 0 45 90)
+			(at 0 45 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8484,7 +8521,7 @@
 			(uuid "06167084-b8bb-4ff6-b6c6-cefd76d7290d")
 		)
 		(pad "17" thru_hole circle
-			(at 0 48 90)
+			(at 0 48 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8497,7 +8534,7 @@
 			(uuid "08ccb721-d3ee-4173-ba69-ed88126aa189")
 		)
 		(pad "18" thru_hole circle
-			(at 0 51 90)
+			(at 0 51 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8510,7 +8547,7 @@
 			(uuid "1754ce13-1763-41f5-b8b5-76d5c28deff0")
 		)
 		(pad "19" thru_hole circle
-			(at 0 54 90)
+			(at 0 54 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8523,7 +8560,7 @@
 			(uuid "33cdd5e4-40b5-49ca-8823-8e151e81561c")
 		)
 		(pad "21" thru_hole circle
-			(at 0 60 90)
+			(at 0 60 270)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -8536,6 +8573,28 @@
 			(uuid "bd1d2da0-5b79-4b16-b4e4-07b6d5693973")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/GIPS-16-1.3dshapes/GIPS-16-Connector-Bracket.step"
+			(offset
+				(xyz -15 6 -1.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -180 90)
+			)
+		)
+		(model "${KIPRJMOD}/GIPS-16-1.3dshapes/GIPS-16-Connector-Bracket.step"
+			(offset
+				(xyz -15 -69 -1.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -180 90)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder"
 		(layer "F.Cu")
@@ -9329,7 +9388,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_espressif_kicad-libraries/espressif.3dshapes/esp32-c5-wroom-1.step"
+		(model "${KICAD10_3RD_PARTY}/3dmodels/com_github_espressif_kicad-libraries/espressif.3dshapes/esp32-c5-wroom-1.step"
 			(offset
 				(xyz -8.75 -13.75 0)
 			)

@@ -5819,7 +5819,7 @@
 		(dnp no)
 		(uuid "7625ebf8-7261-41aa-b957-65e8f1233dd2")
 		(property "Reference" "J4"
-			(at 40.386 134.366 0)
+			(at 46.482 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5828,8 +5828,8 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P_Vertical_TH"
-			(at 40.132 136.398 0)
+		(property "Value" "C49261584"
+			(at 49.276 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5838,7 +5838,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USB_Type-C_vertical_TH:USB_Type-C_Vertical_TH"
+		(property "Footprint" "GIPS-16-1:USB_Type-C_Vertical_TH"
 			(at 43.18 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5860,7 +5860,51 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector Vertical TH"
+			(at 39.37 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hanxia"
+			(at 39.37 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer PN" "HX-TYPE-C 16P 180 LC-B H10.0 TYPE C VERTICAL"
+			(at 39.37 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "JLCPCB"
+			(at 39.37 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" "C49261584"
 			(at 39.37 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5953,7 +5997,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "C2988369"
 			(at 40.64 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5985,7 +6029,51 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector SMT Horizontal"
+			(at 40.64 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "G-Switch"
+			(at 40.64 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer PN" "GT-USB-7010ASV"
+			(at 40.64 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "JLCPCB"
+			(at 40.64 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" "C2988369"
 			(at 40.64 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7857,6 +7945,17 @@
 		)
 		(property "Description" "ESP32-C5-WROOM-1"
 			(at 181.356 70.104 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Espressif Systems"
+			(at 181.61 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
